@@ -1,0 +1,77 @@
+:root{
+  --c-primary:#DA291C;   /* red */
+  --c-secondary:#0F172A; /* charcoal */
+  --c-accent:#3B82F6;    /* steel blue */
+
+  --paper:#FFFFFF;   /* white */
+  --ink:#111111;     /* body text */
+  --tint:#F3F4F6;    /* light gray band */
+  --line:#E5E7EB;    /* divider line */
+}
+
+/* Base */
+body {
+  color: var(--ink);
+  background: var(--paper);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navbar */
+.navbar-darker {
+  background: var(--c-secondary) !important;
+  border-bottom: 1px solid var(--line);
+}
+.navbar-darker .navbar-brand,
+.navbar-darker .nav-link { color: #fff !important; }
+.navbar-darker .nav-link.active {
+  font-weight: 700;
+  border-bottom: 2px solid var(--c-primary);
+}
+
+/* Hero */
+.hero {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+/* Buttons */
+.btn-primary-brand {
+  background: var(--c-primary);
+  color: #fff;
+  border: none;
+}
+.btn-primary-brand:hover { background: #b51f16; }
+
+.btn-accent {
+  background: var(--c-accent);
+  color: #fff;
+  border: none;
+}
+.btn-accent:hover { filter: brightness(.9); }
+
+/* Category buttons */
+.btn-cat {
+  border: 1px solid #2C2F36;
+  color: #2C2F36;
+  background: #fff;
+}
+.btn-cat:hover {
+  border-color: var(--c-primary);
+  color: var(--c-primary);
+}
+
+/* Product cards */
+.card-lite {
+  border-color: var(--line) !important;
+  background: #FAFAFA;
+}
+
+/* Newsletter band */
+.section-tint { background: var(--tint); }
+
+/* Footer */
+.site-footer {
+  background: var(--c-secondary);
+  color: #fff;
+  border-top: 3px solid var(--c-primary);
+}

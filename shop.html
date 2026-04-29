@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My 5.3D · Shop (Category)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="index.css" rel="stylesheet">
+
+  </head>
+  <body>
+
+    <!-- Global Nav -->
+    <nav class="navbar navbar-expand navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">My Clothing company</a>
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+          <li class="nav-item"><a class="nav-link" href="search.html">Search</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+
+      <!-- Banner / Category title -->
+      <section class="bg-light py-4 text-center">
+        <div class="container">
+          <h1 class="h3 mb-1">MEN’S COLLECTIONS</h1>
+          <p class="mb-0">[ Big banner showing images of the latest collection ]</p>
+        </div>
+      </section>
+
+      <!-- Filters + Sort + Products -->
+      <section class="container py-4">
+        <div class="row g-4">
+
+          <!-- FILTERS (left) -->
+          <aside class="col-md-3">
+            <h2 class="h6 mb-3">Filter by</h2>
+            <div class="d-grid gap-2">
+              <button type="button" class="btn btn-outline-secondary btn-sm">Category</button>
+              <button type="button" class="btn btn-outline-secondary btn-sm">Price</button>
+              <button type="button" class="btn btn-outline-secondary btn-sm">Size</button>
+              <button type="button" class="btn btn-outline-secondary btn-sm">Colour</button>
+              <button type="button" class="btn btn-outline-secondary btn-sm">Material</button>
+            </div>
+          </aside>
+
+          <!-- PRODUCTS (right) -->
+          <section class="col-md-9">
+            <!-- Sort row -->
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <div class="h6 mb-0">Sort by</div>
+              <select class="form-select form-select-sm" style="max-width: 180px;">
+                <option selected>Sort…</option>
+                <option>Newest</option>
+                <option>Price: Low → High</option>
+                <option>Price: High → Low</option>
+                <option>Best Sellers</option>
+              </select>
+            </div>
+
+            <!-- Product grid (placeholders) -->
+             <!--mens-->
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+                <div class="border rounded p-3 text-center h-100">
+                  <img src="shirt.jpg" alt="mens" class="img-fluid mb-2">
+                  <div>Striped Shirts</div>
+                  <div class="text-muted">$30</div>
+                </div>
+              </div>
+
+               <!--women-->
+
+              <div class="col">
+                <div class="border rounded p-3 text-center h-100">
+                  <img src="blazer.jpg" alt="women" class="img-fluid mb-2">
+                  <div>Tailored fit blazer and pants</div>
+                  <div class="text-muted">$100</div>
+                </div>
+              </div>
+
+              <!--kids-->
+              <div class="col">
+                <div class="border rounded p-3 text-center h-100">
+                  <img src="kidsfleece.jpg" alt="kids" class="img-fluid mb-2">
+                  <div>Kids yarn fleece</div>
+                  <div class="text-muted">$49.00</div>
+                </div>
+              </div>
+
+              <!--new arrivals-->
+              <div class="col">
+                <div class="border rounded p-3 text-center h-100">
+                  <img src="softshell.jpg" alt="new arrivals" class="img-fluid mb-2">
+                  <div>Soft Shell Jaket</div>
+                  <div class="text-muted">$69.99</div>
+                </div>
+              </div>
+
+              <!--clearance-->
+              <div class="col">
+                <div class="border rounded p-3 text-center h-100">
+                  <img src="crewnecks.jpg" alt="clearance" class="img-fluid mb-2">
+                  <div>crewnecks</div>
+                  <div class="text-muted">Huge clearance sale on crewnecks now <strong>$15.99</strong></storng></div>
+                </div>
+              </div>
+
+              <!--sale-->
+              <div class="col">
+                <div class="border rounded p-3 text-center h-100">
+                  <img src="sambas.jpg" alt="sale" class="img-fluid mb-2">
+                  <div>Adidas sambas</div>
+                  <div class="text-muted">was $170 now <strong>$130</strong></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pagination -->
+            <nav class="mt-4" aria-label="pagination">
+              <ul class="pagination pagination-sm justify-content-center mb-0">
+                <li class="page-item disabled"><span class="page-link">‹</span></li>
+                <li class="page-item active"><span class="page-link">1</span></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item"><a class="page-link" href="#">›</a></li>
+              </ul>
+            </nav>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="bg-dark text-white py-3 mt-4">
+      <div class="container">
+        <small>© 2025 My clothing company</small>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

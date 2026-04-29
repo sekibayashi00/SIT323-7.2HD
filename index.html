@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My 5.3D · Home</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom -->
+  <link href="index.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand navbar-darker">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">My Clothing company</a>
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+        <li class="nav-item"><a class="nav-link" href="aboutus.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="search.html">Search</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero py-5 text-center">
+      <div class="container">
+        <h1 class="h2">Hero Image / Banner</h1>
+        <p class="mb-3">Short intro text about the brand or current promotion.</p>
+        <a href="shop.html" class="btn btn-primary-brand btn-sm">Shop Now</a>
+      </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="container py-4">
+      <h2 class="h5 mb-3 text-center">Featured Categories</h2>
+      <div class="row row-cols-2 row-cols-md-5 g-2">
+        <div class="col"><a class="btn btn-cat w-100" href="shop.html">Men</a></div>
+        <div class="col"><a class="btn btn-cat w-100" href="shop.html">Women</a></div>
+        <div class="col"><a class="btn btn-cat w-100" href="shop.html">Kids</a></div>
+        <div class="col"><a class="btn btn-cat w-100" href="shop.html">New Arrivals</a></div>
+        <div class="col"><a class="btn btn-cat w-100" href="shop.html">Sale</a></div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="container pb-4">
+      <h2 class="h5 mb-3">Featured Products</h2>
+      <div class="row row-cols-1 row-cols-md-3 g-3">
+
+        <div class="col">
+          <div class="border card-lite rounded p-3 text-center">
+            <img src="blacktee.jpg" alt="Product 1" class="img-fluid mb-2">
+            <div>Classic black tee</div>
+            <div class="text-muted">$20.00</div>
+            <a href="shop.html" class="btn btn-sm btn-accent mt-2">View</a>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="border card-lite rounded p-3 text-center">
+            <img src="puffer.jpg" alt="Product 2" class="img-fluid mb-2">
+            <div>Winter Puffer</div>
+            <div class="text-muted">$79.99</div>
+            <a href="shop.html" class="btn btn-sm btn-accent mt-2">View</a>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="border card-lite rounded p-3 text-center">
+            <img src="loafers.jpg" alt="Product 3" class="img-fluid mb-2">
+            <div>Unisex Chunky loafers</div>
+            <div class="text-muted">$80.00</div>
+            <a href="shop.html" class="btn btn-sm btn-accent mt-2">View</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section-tint py-3">
+      <div class="container">
+        <form class="row g-2 align-items-center" role="presentation">
+          <div class="col-auto">
+            <label class="col-form-label">Newsletter:</label>
+          </div>
+          <div class="col">
+            <input type="email" class="form-control form-control-sm" placeholder="you@example.com">
+          </div>
+          <div class="col-auto">
+            <button type="button" class="btn btn-sm btn-cat">Subscribe</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer py-3 mt-4">
+    <div class="container">
+      <small>© 2025 My clothing company</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
