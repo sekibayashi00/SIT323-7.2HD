@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sit323-shop
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: sit323-shop
+  template:
+    metadata:
+      labels:
+        app: sit323-shop
+    spec:
+      containers:
+      - name: app
+        image: docker.io/sekiayashi00/sit323-shop:latest
+        ports:
+        - containerPort: 3000
